@@ -1,0 +1,18 @@
+:root {
+  --brand-paper: #F5F3EC;
+  --brand-ink: #202020;
+  --brand-unknown: #D94C36;
+  --brand-discovery: #337C66;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --radius-small: 4px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --font: "Space Grotesk", system-ui, sans-serif;
+  --target: 44px;
+  --layout-max: 720px;
+}

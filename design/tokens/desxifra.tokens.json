@@ -1,0 +1,77 @@
+{
+  "version": "0.1",
+  "brand": {
+    "paper": "#F5F3EC",
+    "ink": "#202020",
+    "unknown": "#D94C36",
+    "discovery": "#337C66"
+  },
+  "themes": {
+    "paper": {
+      "background": "#F5F3EC",
+      "surface": "#FFFFFF",
+      "text": "#202020",
+      "muted": "#66645D",
+      "border": "#7C7970",
+      "accent": "#B33324",
+      "accent-hover": "#8F281D",
+      "on-accent": "#FFFFFF",
+      "success": "#24634F",
+      "on-success": "#FFFFFF",
+      "focus": "#24634F",
+      "danger": "#B33324",
+      "puzzle-bg": "#F5F3EC",
+      "puzzle-ink": "#202020",
+      "recovered-bg": "#E3EEE6"
+    },
+    "dark": {
+      "background": "#202020",
+      "surface": "#292929",
+      "text": "#F5F3EC",
+      "muted": "#B9B7AD",
+      "border": "#8F8D83",
+      "accent": "#F58A78",
+      "accent-hover": "#FFAB9C",
+      "on-accent": "#202020",
+      "success": "#78C5AA",
+      "on-success": "#202020",
+      "focus": "#78C5AA",
+      "danger": "#F58A78",
+      "puzzle-bg": "#F5F3EC",
+      "puzzle-ink": "#202020",
+      "recovered-bg": "#344B42"
+    }
+  },
+  "typography": {
+    "family": "Space Grotesk",
+    "weights": [
+      400,
+      700
+    ],
+    "body": "1rem",
+    "small": "0.875rem",
+    "heading": "1.5rem",
+    "display": "2rem",
+    "lineHeight": 1.5
+  },
+  "space": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px"
+  },
+  "radius": {
+    "small": "4px",
+    "control": "8px",
+    "card": "12px"
+  },
+  "target": "44px",
+  "layout": {
+    "maxWidth": "720px",
+    "gutter": "16px",
+    "puzzleRatio": "16 / 10"
+  },
+  "motion": "none"
+}

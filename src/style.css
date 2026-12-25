@@ -1,0 +1,13 @@
+.app{max-width:640px;padding-bottom:24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{width:clamp(124px,35vw,192px);height:auto}
+.tagline{margin:0 0 16px;color:var(--muted)}
+.dx-nav{border-top:0;border-bottom:1px solid var(--border);padding:0 0 6px}
+.demo{color:var(--muted);font-size:.875rem;margin:20px 0}
+main{display:grid;gap:16px}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.875rem;color:var(--muted);flex-wrap:wrap}
+.rebus{white-space:pre-line;text-align:center;font-size:clamp(1.7rem,8vw,4rem);font-weight:700;line-height:1.15;padding:20px}
+.full{width:100%;margin-top:8px}.actions{display:flex;gap:12px;flex-wrap:wrap}.actions>*{flex:1}
+h2{font-size:1.2rem;margin:0}p{margin:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.file{max-width:110px;font-size:.75rem}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);font-size:.875rem;color:var(--muted)}

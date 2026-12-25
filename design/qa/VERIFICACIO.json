@@ -1,0 +1,63 @@
+{
+  "svgXmlParsed": 46,
+  "pngIconsVerified": 7,
+  "fontCoverage": [
+    {
+      "file": "SpaceGrotesk_700Bold.ttf",
+      "family": "Space Grotesk",
+      "version": "Version 2.000",
+      "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "sha256": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9"
+    },
+    {
+      "file": "SpaceGrotesk_400Regular.ttf",
+      "family": "Space Grotesk",
+      "version": "Version 2.000",
+      "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "sha256": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725"
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "name": "AGENTS.md",
+      "sha256": "a2e91e6f381089ce7dd3de5fdc8c101d275554148d0f4d16c60c0b386916c689",
+      "version": "0.2"
+    },
+    {
+      "name": "DESXIFRA_EDITORIAL.md",
+      "sha256": "5e4f9fff3c353f5563bcdc7716fc7d20c7e28b04410627200e4fc0b05e541575",
+      "version": "0.2"
+    },
+    {
+      "name": "DESXIFRA_GDD.md",
+      "sha256": "3abed6c24f4f150713487b4618362b4846554b96d23073ff39190503cf1b4886",
+      "version": "0.2"
+    },
+    {
+      "name": "DESXIFRA_TECHNICAL.md",
+      "sha256": "39d60c27f8864a46043a3ece9f80c4dce8a247d314e1e1b7b13e99a8662e759b",
+      "version": "0.2"
+    },
+    {
+      "name": "DESXIFRA_VISUAL.md",
+      "sha256": "2440aad6bbbfb55dcd44bc5edc2561da1aa00b2f0b79871575d6e2182ce4cde4",
+      "version": "0.2"
+    },
+    {
+      "name": "ROADMAP.md",
+      "sha256": "3d03e498f33e39247e58359fce4df8a42ed29cc4499d4bb94d08153c7af0c6e5",
+      "version": "0.2"
+    }
+  ],
+  "contrastPairsPassed": 38,
+  "browserRendering": "No disponible: binari Chromium absent. Catàleg HTML no provat en navegador.",
+  "identityBoardRendered": true,
+  "htmlReferencesVerified": true,
+  "icoSizes": [
+    16,
+    32,
+    48
+  ],
+  "manifestIconDimensionsVerified": true,
+  "visualBoardReviewed": true
+}

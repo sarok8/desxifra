@@ -1,0 +1,4 @@
+import type {Game} from './core.ts';
+function open():Promise<IDBDatabase>{return new Promise((resolve,reject)=>{const r=indexedDB.open('desxifra-development',1);r.onupgradeneeded=()=>r.result.createObjectStore('local');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+export async function read():Promise<Game>{const db=await open();return new Promise((resolve,reject)=>{const t=db.transaction('local','readonly'),r=t.objectStore('local').get('game');r.onsuccess=()=>resolve(r.result??{});r.onerror=()=>reject(r.error);t.oncomplete=()=>db.close();});}
+export async function write(game:Game):Promise<void>{const db=await open();return new Promise((resolve,reject)=>{const t=db.transaction('local','readwrite');t.objectStore('local').put(game,'game');t.oncomplete=()=>{db.close();resolve()};t.onerror=()=>{db.close();reject(t.error)};t.onabort=()=>{db.close();reject(t.error)};});}

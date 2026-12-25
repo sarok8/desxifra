@@ -1,0 +1,18 @@
+:root, [data-theme="paper"] {
+  color-scheme: light;
+  --background: #F5F3EC;
+  --surface: #FFFFFF;
+  --text: #202020;
+  --muted: #66645D;
+  --border: #7C7970;
+  --accent: #B33324;
+  --accent-hover: #8F281D;
+  --on-accent: #FFFFFF;
+  --success: #24634F;
+  --on-success: #FFFFFF;
+  --focus: #24634F;
+  --danger: #B33324;
+  --puzzle-bg: #F5F3EC;
+  --puzzle-ink: #202020;
+  --recovered-bg: #E3EEE6;
+}
