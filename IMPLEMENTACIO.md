@@ -17,3 +17,9 @@ Dependències fixades amb npm i lockfile. Vite és proposta tècnica coherent am
 - GitHub Actions: `.github/workflows/pages.yml`; npm ci, proves, compilació i desplegament només a main, amb permisos mínims i versions d'accions fixades per SHA. Inclou llicències a l'artefacte.
 - Primera execució [#1](https://github.com/sarok8/desxifra/actions/runs/51824317140) superada (build i deploy). Compilació local superada, 5/5 proves unitàries. Verificació en navegador d'escriptori: càrrega, resposta incorrecta, pista única, encert i explicació, estadístiques, arxiu i mode fosc. Pendent prova en dispositiu mòbil real i offline.
 - S'ha establert noindex/nofollow durant l'alfa com a decisió de producció provisional (no és control d'accés). No hi ha corpus de producció ni publicació diària.
+
+## 26/12/2026 · Retorn privat, PWA i catàleg diari
+
+DEV-07.02: Òscar valida formulari privat i anònim sense compte. Implementació de producció: Formspree, endpoint per variable de compilació; no es demana identitat ni s'envien respostes o estadístiques. Sense configurar la bústia només hi ha còpia manual, sense enviament. Queden la configuració i prova de recepció real. No es garanteix anonimat tècnic davant el proveïdor.
+DEV-03.07/DEV-04.04: catàleg públic amb data civil catalana i SVG, mode demostració separat, memòria cau offline versionada, comprovació de build contra futurs. Proves unitàries (9/9), compilació i prova de navegador Chromium a 390 px: enviament simulat, mode fosc, resolució, arxiu i recàrrega offline superats. Pendent dispositiu real i verificació integral amb calendari real. L'automatització privada està desactivada. No s'ha publicat cap jeroglífic real.
+Vegeu [guia de posada en viu](POSADA_EN_VIU.md).

@@ -11,3 +11,13 @@ main{display:grid;gap:16px}
 h2{font-size:1.2rem;margin:0}p{margin:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .file{max-width:110px;font-size:.75rem}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);font-size:.875rem;color:var(--muted)}
+.report{border-top:1px solid var(--border);padding-top:8px;margin-top:8px}
+.report-trigger{font-weight:400;font-size:.875rem;padding-inline:0;color:var(--muted)}
+.report-panel{margin-top:8px}
+.report-form{display:grid;gap:12px}
+.report-form fieldset{margin:0;padding:0;border:0;display:grid;gap:4px;min-width:0}
+.report-form legend,.report-form>label{font-weight:700}
+.report-choice{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.report-choice input{width:20px;height:20px;accent-color:var(--accent);flex:none}
+.report-form textarea{font:inherit;resize:vertical;min-height:112px}
+.report-form .actions{margin-top:4px}

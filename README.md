@@ -6,7 +6,7 @@ Repositori públic del joc. Estat: **prototip de desenvolupament**, no llançat.
 
 ## Desenvolupament
 
-Amb Node.js 22+ (recomanat 24):
+Amb Node.js 24:
 ```sh
 npm install
 npm run dev
@@ -15,7 +15,7 @@ npm run build
 npm run preview
 ```
 
-El prototip usa React, TypeScript, Vite i IndexedDB; els recursos visuals F02 són a `design/`. No s'ha activat GitHub Pages ni cap publicador. Les dades reals futures són exclusives del taller privat.
+El prototip usa React, TypeScript, Vite i IndexedDB; els recursos visuals F02 són a `design/`. GitHub Pages està actiu per a l’alfa; la publicació real encara no està activada. [Guia de posada en viu i retorn privat](POSADA_EN_VIU.md). Les dades reals futures són exclusives del taller privat.
 
 ## Documents
 [GDD](DESXIFRA_GDD.md) · [Visual](DESXIFRA_VISUAL.md) · [Editorial](DESXIFRA_EDITORIAL.md) · [Tècnic](DESXIFRA_TECHNICAL.md) · [Full de ruta](ROADMAP.md) · [Agents](AGENTS.md) · [Estat](IMPLEMENTACIO.md)

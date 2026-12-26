@@ -150,3 +150,6 @@ Propers passos immediats: revisar v0.2, acordar decisions que bloquegen F1 i aut
 ## Registre d'execució · 25/12/2026
 
 F02: marca validada i recursos produïts. F03: repositoris sarok8/desxifra (públic) i sarok8/desxifra-studio (privat) creats; inicialització en curs. F04: prototip inicial de demostració, pendent de verificació integral. El full de ruta v0.2 es conserva com a historial de planificació; [IMPLEMENTACIO.md](IMPLEMENTACIO.md) conté l'estat operatiu. No hi ha desplegament ni llançament.
+
+## Registre d'execució · 26/12/2026
+DEV-03.07/DEV-04.04: catàleg i memòria cau, publicador privat preparat i provat amb fixtures sintètiques; verificació integral en producció pendent. DEV-07.02: botó d'avís privat sense compte validat, implementació i prova simulada fetes; configuració de bústia i prova real pendents. DEV-07.01: alfa pública, llançament real pendent de revisió, calendari i autorització. [Guia](POSADA_EN_VIU.md).

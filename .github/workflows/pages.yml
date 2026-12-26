@@ -24,6 +24,8 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+        env:
+          VITE_FEEDBACK_FORM_ID: ${{ vars.DESXIFRA_FEEDBACK_FORM_ID }}
       - name: Inclou les llicències
         run: |
           cp LICENSE dist/LICENSE
