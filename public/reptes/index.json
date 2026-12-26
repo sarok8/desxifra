@@ -1,1 +1,20 @@
-{"version":1,"mode":"demo","puzzles":[]}
+{
+  "version": 1,
+  "mode": "beta",
+  "betaEnd": "2027-01-01",
+  "puzzles": [
+    {
+      "id": "pilot-01-02-06",
+      "revision": 1,
+      "level": 6,
+      "question": "Quina hortalissa obtenim?",
+      "alt": "Un rostre amb A ratllada, signe més i una bassa petita amb joncs.",
+      "answer": "carbassa",
+      "acceptedAnswers": [],
+      "hint": "Primer elimina l’última lletra del nom del rostre.",
+      "explanation": "CARA sense A dona CAR. Una BASSA és el segon dibuix. CAR + BASSA = CARBASSA.",
+      "publishDate": "2026-12-26",
+      "image": "pilot-01-02-06.svg"
+    }
+  ]
+}
