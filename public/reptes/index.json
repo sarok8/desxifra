@@ -15,6 +15,19 @@
       "explanation": "CARA sense A dona CAR. Una BASSA és el segon dibuix. CAR + BASSA = CARBASSA.",
       "publishDate": "2026-12-26",
       "image": "pilot-01-02-06.svg"
+    },
+    {
+      "id": "pilot-01-03-07",
+      "revision": 1,
+      "level": 7,
+      "question": "Quin plat tradicional català hi ha amagat?",
+      "alt": "Un escut amb T → D a sota, signe més i una figura femenina assenyalada des d’una silueta que parla.",
+      "answer": "escudella",
+      "acceptedAnswers": [],
+      "hint": "Anomena la peça de protecció i canvia l’última consonant; segueix amb el pronom femení.",
+      "explanation": "ESCUT canviant T per D dona ESCUD. + ELLA = ESCUDELLA.",
+      "publishDate": "2026-12-27",
+      "image": "pilot-01-03-07.svg"
     }
   ]
 }
