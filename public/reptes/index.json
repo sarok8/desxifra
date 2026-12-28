@@ -28,6 +28,19 @@
       "explanation": "ESCUT canviant T per D dona ESCUD. + ELLA = ESCUDELLA.",
       "publishDate": "2026-12-27",
       "image": "pilot-01-03-07.svg"
+    },
+    {
+      "id": "pilot-01-01-01",
+      "revision": 1,
+      "level": 1,
+      "question": "Quina expressió vol dir no estar atent?",
+      "alt": "Un rostre humà entre tres núvols; el rostre central és visible.",
+      "answer": "tenir el cap als núvols",
+      "acceptedAnswers": [],
+      "hint": "La posició del cap és la clau.",
+      "explanation": "El cap de la persona està envoltat de núvols: té el cap als núvols.",
+      "publishDate": "2026-12-28",
+      "image": "pilot-01-01-01.svg"
     }
   ]
 }
