@@ -41,6 +41,19 @@
       "explanation": "El cap de la persona està envoltat de núvols: té el cap als núvols.",
       "publishDate": "2026-12-28",
       "image": "pilot-01-01-01.svg"
+    },
+    {
+      "id": "pilot-01-02-02",
+      "revision": 1,
+      "level": 2,
+      "question": "Com es desplaçava el nadó abans de caminar?",
+      "alt": "Quatre grapes metàl·liques de la mateixa mida, en retícula de dos per dos.",
+      "answer": "a quatre grapes",
+      "acceptedAnswers": [],
+      "hint": "Compta els objectes i digues-ne el nom.",
+      "explanation": "Hi ha quatre grapes metàl·liques: el nadó anava a quatre grapes.",
+      "publishDate": "2026-12-29",
+      "image": "pilot-01-02-02.svg"
     }
   ]
 }
