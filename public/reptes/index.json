@@ -54,6 +54,19 @@
       "explanation": "Hi ha quatre grapes metàl·liques: el nadó anava a quatre grapes.",
       "publishDate": "2026-12-29",
       "image": "pilot-01-02-02.svg"
+    },
+    {
+      "id": "pilot-01-03-03",
+      "revision": 1,
+      "level": 3,
+      "question": "Quin objecte ens protegeix de la pluja?",
+      "alt": "Un senyal octagonal amb una mà alçada de palmell, signe més i una gota d’aigua.",
+      "answer": "paraigua",
+      "acceptedAnswers": [],
+      "hint": "El primer símbol indica una ordre, no un lloc.",
+      "explanation": "El senyal demana parar (PARA) i la gota representa AIGUA: PARAIGUA.",
+      "publishDate": "2026-12-30",
+      "image": "pilot-01-03-03.svg"
     }
   ]
 }
