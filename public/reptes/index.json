@@ -67,6 +67,19 @@
       "explanation": "El senyal demana parar (PARA) i la gota representa AIGUA: PARAIGUA.",
       "publishDate": "2026-12-30",
       "image": "pilot-01-03-03.svg"
+    },
+    {
+      "id": "pilot-01-04-04",
+      "revision": 1,
+      "level": 4,
+      "question": "Quin tipus de finestra rodona dels vaixells hi ha amagat?",
+      "alt": "Cap d’un boví amb una línia que connecta un ull a un detall ampliat de l’ull.",
+      "answer": "ull de bou",
+      "acceptedAnswers": [],
+      "hint": "Fixa’t en l’animal i en l’element ampliat.",
+      "explanation": "La part destacada és l’ULL del BOU: un ull de bou és una finestreta rodona.",
+      "publishDate": "2026-12-31",
+      "image": "pilot-01-04-04.svg"
     }
   ]
 }
