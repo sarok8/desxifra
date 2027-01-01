@@ -80,6 +80,19 @@
       "explanation": "La part destacada és l’ULL del BOU: un ull de bou és una finestreta rodona.",
       "publishDate": "2026-12-31",
       "image": "pilot-01-04-04.svg"
+    },
+    {
+      "id": "pilot-01-01-05",
+      "revision": 1,
+      "level": 5,
+      "question": "Quina vila catalana s’hi amaga?",
+      "alt": "Dibuix d’un riu amb una U ratllada a sota, signe més i un pollet.",
+      "answer": "Ripoll",
+      "acceptedAnswers": [],
+      "hint": "Posa nom als dibuixos i elimina la lletra indicada.",
+      "explanation": "RIU sense U dona RI. El segon dibuix és un poll (cria de gallina). RI + POLL = RIPOLL.",
+      "publishDate": "2027-01-01",
+      "image": "pilot-01-01-05.svg"
     }
   ]
 }
