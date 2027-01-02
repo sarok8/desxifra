@@ -195,7 +195,7 @@ L'arxiu públic creix amb els reptes que s'han publicat. Les dades de jugador no
 
 ## 8. Seguretat, accessibilitat i qualitat [P]
 
-- No demanar credencials. [V] Analítica anònima i respectuosa amb la privacitat. [P] Proveïdor i infraestructura externa pendents (Matomo o alternativa lleugera a valorar), minimitzar dades, agregar ús, no enviar respostes, historial, identificadors persistents ni contingut IndexedDB. Revisar anonimització efectiva, IP/logs, cookies, consentiment i opció de desactivació segons el disseny; cap integració fins a aquesta verificació.
+- No demanar credencials. [V] Analítica anònima i respectuosa amb la privacitat. [P] GoatCounter escollit per Òscar el 02/01/2027. Integració limitada a una visita general al joc públic: ruta fixa, sense paràmetres de consulta ni referents explícits, esdeveniments desactivats. No transmetre respostes, pistes, abandons, intents, durades, historial, identificadors de reptes ni contingut IndexedDB. Política de privacitat i opció de desactivació a Ajuda. Revisar al tauler de GoatCounter que «Individual pageviews» estigui desactivat i desactivar les dimensions agregades que no calguin. Segons el proveïdor, IP i User-Agent s'utilitzen temporalment en memòria per agrupar visites; no s'emmagatzemen de manera persistent. Vegeu [privacitat](https://www.goatcounter.com/help/privacy) i [API JavaScript](https://www.goatcounter.com/help/js).
 - Evitar HTML no fiable; tractar els textos com a text. Validar i sanejar SVG i imatges importats; no permetre scripts o referències externes arbitràries.
 - Comprovar recorreguts amb teclat, lector de pantalla, dispositius tàctils i ampliació.
 - PWA obligatòria des de v1 [V]: servei offline per als continguts descarregats prèviament; política de memòria cau [P] amb app shell, índex i actius versionats, indicar connexió i disponibilitat real. No mostrar un repte antic com si fos l'actual, no predescarregar futurs ni sincronitzar dades personals amb servidor. Provar ús offline, canvi de dia, reconnexió i actualització de recursos. Mode fosc i sons opcionals, sense animacions [V].
@@ -225,7 +225,7 @@ L'arxiu públic creix amb els reptes que s'han publicat. Les dades de jugador no
 | T-O01 | Limitació del client estàtic sobre solucions ja publicades explicitada; acceptació operativa pendent. |
 | T-O02 | CC 4.0 validada; GPL només v3 o v3+ i drets de recursos pendents. |
 | T-O03 | Noms exactes de repositoris i adreça final oberts. |
-| T-P07 | Proveïdor, infraestructura i garanties d'analítica anònima pendents. |
+| T-P07 | GoatCounter escollit; verificar configuració agregada i recompte real abans de donar la tasca per tancada. |
 | T-P08 | Regles detallades de recuperació, assoliments, reinici i imports pendents de proves. |
 | T-P09 | Mode fosc, sons i PWA: originals, contrast, controls i política offline pendents. |
 
