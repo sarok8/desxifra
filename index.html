@@ -1,2 +1,16 @@
 <!doctype html>
-<html lang="ca"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#F5F3EC"><link rel="icon" href="./icon.svg"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.webmanifest"><title>Desxifra — Mira. Pensa. Desxifra.</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<html lang="ca"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#F5F3EC"><link rel="icon" href="./icon.svg"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="manifest" href="./manifest.webmanifest"><title>Desxifra — Mira. Pensa. Desxifra.</title><!-- Analítica d’ús agregada; només al joc públic, sense dades de partides. -->
+<script>
+  if (location.hostname === 'sarok8.github.io' && location.pathname.startsWith('/desxifra/')) {
+    const analytics = document.createElement('script');
+    analytics.setAttribute('data-goatcounter', 'https://desxifra.goatcounter.com/count');
+    analytics.setAttribute('data-goatcounter-settings', JSON.stringify({
+      path: '/desxifra/', title: 'Desxifra', referrer: '', no_events: true
+    }));
+    analytics.async = true;
+    analytics.referrerPolicy = 'no-referrer';
+    analytics.src = 'https://gc.zgo.at/count.js';
+    document.head.appendChild(analytics);
+  }
+</script>
+</head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
